@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本語 Tutor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="title-block">
+        <h1>日本語 Tutor</h1>
+        <p class="subtitle">Practice conversational Japanese with an AI tutor</p>
+      </div>
+      <div class="controls">
+        <div class="level-switch" role="group" aria-label="Level">
+          <button class="level-btn active" data-level="beginner">Beginner</button>
+          <button class="level-btn" data-level="intermediate">Intermediate</button>
+          <button class="level-btn" data-level="advanced">Advanced</button>
+        </div>
+        <button class="reset-btn" id="reset-btn" title="Start a new conversation">New chat</button>
+      </div>
+    </header>
+
+    <main class="chat-panel">
+      <div class="chat-log" id="chat-log">
+        <div class="empty-state" id="empty-state">
+          <p>Say hello to get started, or try one of these:</p>
+          <div class="starter-chips" id="starter-chips"></div>
+        </div>
+      </div>
+      <div class="typing-indicator" id="typing-indicator" hidden>
+        <span></span><span></span><span></span>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Type in Japanese or English…"
+        autocomplete="off"
+      />
+      <button id="send-btn">Send</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
