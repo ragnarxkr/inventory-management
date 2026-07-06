@@ -2,6 +2,9 @@
 
 Factory Inventory Management System Demo with GitHub integration - Full-stack application with Vue 3 frontend, Python FastAPI backend, and in-memory mock data (no database).
 
+## Memory
+- For photo-based pile/coin count estimation (e.g. MrBeast-style guessing contests), read `notes/penny-room-estimation-lessons.md` first — key lesson: trust the depth measured at transparent boundaries, assume unseen interior is shallower, and expect meme-driven numbers that are still multiples of shipping units.
+
 ## Critical Tool Usage Rules
 
 ### Subagents
